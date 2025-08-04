@@ -1,0 +1,99 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 35 100% 64%;
+    --primary-foreground: 0 0% 7%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 35 100% 64%;
+    --accent-foreground: 0 0% 7%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 35 100% 64%;
+
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-barbershop-dark text-foreground antialiased;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+
+  .gold-text {
+    @apply text-barbershop-gold;
+  }
+
+  .gold-underline {
+    position: relative;
+  }
+
+  .gold-underline::after {
+    content: '';
+    @apply block h-1 bg-barbershop-gold w-24 mt-4 mb-6 mx-auto;
+  }
+
+  .carousel-container {
+    @apply overflow-hidden relative;
+  }
+  
+  .carousel-track {
+    @apply flex transition-transform ease-out duration-500;
+  }
+
+  .section-padding {
+    @apply px-4 py-16 md:px-8 md:py-24;
+  }
+
+  .button-gold {
+    @apply bg-barbershop-gold text-black font-medium py-3 px-8 rounded-md transition-all hover:bg-opacity-90 inline-block;
+  }
+  
+  .button-outline {
+    @apply border border-barbershop-gold text-barbershop-gold font-medium py-3 px-8 rounded-md transition-all hover:bg-barbershop-gold hover:bg-opacity-10 inline-block;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl mb-3 text-center;
+  }
+  
+  .section-subtitle {
+    @apply uppercase text-sm tracking-widest text-barbershop-gold mb-2 text-center;
+  }
+}
